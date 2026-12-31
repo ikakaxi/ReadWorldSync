@@ -2,3 +2,7 @@ data/
 __pycache__/
 *.log
 *.pyc
+
+# 本机私有部署笔记与配置（不提交）
+DEPLOY.local.md
+readworld-sync.service
